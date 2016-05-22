@@ -1,5 +1,5 @@
 # Components of Architecture
-https://4.downloader.disk.yandex.ru/preview/afd4006c633d253ed2bb82f519e795829e4bcafe0aad9afa8126baaf0feed297/inf/gfSMsMmdVnyqqRMBlLu4oCpr2DtwAVcRY40XppEgHNbdt2lH9-EtJhXf4DKW8G0Y7fLF5MH9-Go8i3usuS16BA%3D%3D?uid=234367344&filename=arch.png&disposition=inline&hash=&limit=0&content_type=image%2Fpng&tknv=v2&size=1249x503
+https://yadi.sk/i/IU2eiGUortvwB
 ### 1.Веб-интерфейс пользователя и администратор 
 – веб-сайт, являющийся интерфейсом для работы пользователя и администратора. Пользователь имеет возможность просматривать общую и ежедневную статистику.
 ### 2. Краулер 
@@ -11,7 +11,7 @@ https://4.downloader.disk.yandex.ru/preview/afd4006c633d253ed2bb82f519e795829e4b
 ### 5.Десктопный интерфейс администратор 
 – приложение, разработанное для деcктопной версии Windows. Администратор получает возможность настраивать работу системы, заполнять справочники, а также просматривать общую и ежедневную статистику.
 
-https://3.downloader.disk.yandex.ru/preview/db645092aefd34230e71eb24619e21697efe3db20f77b282ec1ff703a07d9139/inf/gfSMsMmdVnyqqRMBlLu4oAfbRvEKg75IPcmfLwyw_vvnzNNNtXdM67bcWMhlg2xv7k0-hEOEAHtsYJZiRcGuXg%3D%3D?uid=234367344&filename=osnova.png&disposition=inline&hash=&limit=0&content_type=image%2Fpng&tknv=v2&size=285x500
+https://yadi.sk/i/6LeG5fOErtvyD
 
 ### 1.	Persons (личности)
 – таблица базы данных, отвечающая за хранение имен личностей. Каждой личности соответствует от 0 до бесконечности ключевых слов.
