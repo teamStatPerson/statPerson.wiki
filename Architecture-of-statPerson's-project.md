@@ -1,5 +1,5 @@
 # Components of Architecture
-![](data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7)
+![](https://4.downloader.disk.yandex.ru/preview/afd4006c633d253ed2bb82f519e795829e4bcafe0aad9afa8126baaf0feed297/inf/gfSMsMmdVnyqqRMBlLu4oCpr2DtwAVcRY40XppEgHNbdt2lH9-EtJhXf4DKW8G0Y7fLF5MH9-Go8i3usuS16BA%3D%3D?uid=234367344&filename=arch.png&disposition=inline&hash=&limit=0&content_type=image%2Fpng&tknv=v2&size=1249x503)
 ### 1.Веб-интерфейс пользователя и администратор 
 – веб-сайт, являющийся интерфейсом для работы пользователя и администратора. Пользователь имеет возможность просматривать общую и ежедневную статистику.
 ### 2. Краулер 
