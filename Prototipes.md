@@ -1,5 +1,5 @@
 # Общая статистика
-![](https://yadi.sk/i/io4FUZGvrtupd)
+https://yadi.sk/i/io4FUZGvrtupd
 # Ежедневная статистика
 # Справочник:
 ### Добавить
