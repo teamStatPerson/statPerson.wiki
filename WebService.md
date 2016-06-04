@@ -64,3 +64,99 @@
 * {адрес_сайта}/userapi/statistics/persons/{ид_личности} - если добавить параметры запроса beginDate и endDate в формате dd.mm.yy, то будет выдана ежедневная статистика в заданном периоде.
 ** пример запроса ** ..../userapi/statistics/person/2?endDate=05.03.16&beginDate=02.03.16
 ``````````
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<statistics>
+    <date>03.03.0016
+      <siteRank>
+        <rank>5</rank>
+        <site>
+            <id>2</id>
+            <name>rbc.ru</name>
+        </site>
+     </siteRank>
+     <siteRank>
+        <rank>39</rank>
+        <site>
+            <id>3</id>
+            <name>ria.ru</name>
+        </site>
+     </siteRank>
+     <siteRank>
+        <rank>2</rank>
+        <site>
+            <id>1</id>
+            <name>lenta.ru</name>
+        </site>
+     </siteRank>
+ </date>
+ <date>04.03.0016
+   <siteRank>
+    <rank>37</rank>
+    <site>
+        <id>2</id>
+        <name>rbc.ru</name>
+    </site>
+</siteRank>
+<siteRank>
+    <rank>37</rank>
+    <site>
+        <id>3</id>
+        <name>ria.ru</name>
+    </site>
+</siteRank>
+<siteRank>
+    <rank>36</rank>
+    <site>
+        <id>1</id>
+        <name>lenta.ru</name>
+    </site>
+</siteRank>
+</date>
+<date>02.03.0016
+  <siteRank>
+    <rank>43</rank>
+    <site>
+        <id>2</id>
+        <name>rbc.ru</name>
+    </site>
+</siteRank>
+<siteRank>
+    <rank>6</rank>
+    <site>
+        <id>3</id>
+        <name>ria.ru</name>
+    </site>
+</siteRank>
+<siteRank>
+    <rank>47</rank>
+    <site>
+        <id>1</id>
+        <name>lenta.ru</name>
+    </site>
+</siteRank>
+</date>
+<date>05.03.0016
+  <siteRank>
+    <rank>9</rank>
+    <site>
+        <id>2</id>
+        <name>rbc.ru</name>
+    </site>
+</siteRank>
+<siteRank>
+    <rank>25</rank>
+    <site>
+        <id>3</id>
+        <name>ria.ru</name>
+    </site>
+</siteRank>
+<siteRank>
+    <rank>48</rank>
+    <site>
+        <id>1</id>
+        <name>lenta.ru</name>
+    </site>
+</siteRank>
+</date>
+</statistics>
+``````````
