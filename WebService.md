@@ -62,7 +62,9 @@
 </siteRanks>
 ``````````
 * {адрес_сайта}/userapi/statistics/persons/{ид_личности} - если добавить параметры запроса beginDate и endDate в формате dd.mm.yy, то будет выдана ежедневная статистика в заданном периоде.
-** пример запроса ** ..../userapi/statistics/person/2?endDate=05.03.16&beginDate=02.03.16
+
+** пример запроса ** 
+..../userapi/statistics/person/2?endDate=05.03.16&beginDate=02.03.16
 ``````````
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <statistics>
